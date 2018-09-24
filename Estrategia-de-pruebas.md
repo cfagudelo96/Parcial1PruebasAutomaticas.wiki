@@ -1,1 +1,14 @@
-Welcome to the Parcial1PruebasAutomaticas wiki!
+# Estrategia general
+Se expone en esta wiki la estrategia de pruebas a aplicar para la aplicación web [Los Estudiantes](https://losestudiantes.co/) y la aplicación móvil [AntennaPod](https://play.google.com/store/apps/details?id=de.danoeh.antennapod&hl=es_CO) en el contexto de la porción práctica del primer parcial de Pruebas Automáticas (MISO-4208).
+
+Para empezar, se aclara que para ambas aplicaciones se tiene un presupuesto de 10 horas hombre y 10 horas máquina para la realización de pruebas. Se tratará de dar a ambas aplicaciones una cantidad igual de horas hombre y horas máquina, aunque esto no es garantizado. También, debido a las restricciones que tengo como persona que recientemente ingresó al mundo laboral y debe pasar horas en sistemas de transporte público, este tiempo será destinado a realizar pruebas exploratorias sobre ambas aplicaciones para descubrir sus funcionalidades y pensar mejor en cómo construir las pruebas automáticas sobre la aplicación. Para ambas aplicaciones se realizarán además pruebas de tipo random, puesto que estas aprovechan bastante el tiempo de máquina disponible. A continuación, se hará un análisis del contexto y las características de cada aplicación para orientar la estrategia de pruebas.
+
+## Estrategia para Los Estudiantes
+Los Estudiantes es una aplicación web creada con el objetivo de permitir a los estudiantes universitarios ~~criticar sin piedad~~ calificar a los docentes de sus instituciones educativas, exponiendo las fortalezas y debilidades de cada docente como pedagogos. La aplicación se encuentra actualmente en un estado funcional, contando ya con múltiples usuarios y registros de calificaciones. La aplicación es además responsive.
+
+Dadas las características de esta aplicación será importante realizar pruebas desde múltiples navegadores, usando también múltiples dimensiones para asegurarse que su comportamiento responsive sea adecuado.
+
+## Estrategia para AntennaPod
+AntennaPod es una aplicación móvil Open Source para dispositivos Android que permite suscribirse y descargar podcasts. La aplicación se encuentra actualmente en un estado funcional y goza de una buena calificación en la Google Playstore.
+
+Para esta aplicación será importante realizar pruebas random dada la facilidad para realizarlas en Android.
