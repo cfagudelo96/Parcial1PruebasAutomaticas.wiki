@@ -8,6 +8,8 @@ Los Estudiantes es una aplicación web creada con el objetivo de permitir a los 
 
 Dadas las características de esta aplicación será importante realizar pruebas desde múltiples navegadores, usando también múltiples dimensiones para asegurarse que su comportamiento responsive sea adecuado.
 
+Para aplicar random testing en esta aplicación se hará uso de la librería GremlinsJS, modificando los gremlins de forma tal que no generen tantas acciones innecesarias. También se implementará un logger de forma tal que pueda accederse a los registros de las acciones generadas por los gremlins para ver los trazos que llevaron a error, también se guardará registro de las semillas utilizadas en cada ejecución. Se registrará un error en los gremlins si los fps de la aplicación bajan de un threshold.
+
 ## Estrategia para AntennaPod
 AntennaPod es una aplicación móvil Open Source para dispositivos Android que permite suscribirse y descargar podcasts. La aplicación se encuentra actualmente en un estado funcional y goza de una buena calificación en la Google Playstore.
 
