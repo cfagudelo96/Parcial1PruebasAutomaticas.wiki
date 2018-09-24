@@ -10,6 +10,16 @@ Dadas las características de esta aplicación será importante realizar pruebas
 
 Para aplicar random testing en esta aplicación se hará uso de la librería GremlinsJS, modificando los gremlins de forma tal que no generen tantas acciones innecesarias. También se implementará un logger de forma tal que pueda accederse a los registros de las acciones generadas por los gremlins para ver los trazos que llevaron a error, también se guardará registro de las semillas utilizadas en cada ejecución. Se registrará un error en los gremlins si los fps de la aplicación bajan de un threshold.
 
+Las especies de gremlins y mogwais que serán usadas teniendo en cuenta que los estudiantes es una aplicación web serán las siguientes:
+* clickerGremlin: Se restringe este gremlin para que haga únicamente click en botones, anchor tags e imágenes.
+* formFillerGremlin: Se restringe este gremlin para que solo tenga interacción con elementos visibles y habilitados.
+* scrollerGremlin.
+* alertMogwai.
+* fpsMogwai.
+* gizmoMogwai.
+
+También se cambia la estrategia de la horda para darle una prioridad mayor al formFiller gremlin (45%), luego al clicker gremlin (45%) y por último al scroller (10%).
+
 ## Estrategia para AntennaPod
 AntennaPod es una aplicación móvil Open Source para dispositivos Android que permite suscribirse y descargar podcasts. La aplicación se encuentra actualmente en un estado funcional y goza de una buena calificación en la Google Playstore.
 
