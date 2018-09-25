@@ -23,4 +23,4 @@ También se cambia la estrategia de la horda para darle una prioridad mayor al f
 ## Estrategia para AntennaPod
 AntennaPod es una aplicación móvil Open Source para dispositivos Android que permite suscribirse y descargar podcasts. La aplicación se encuentra actualmente en un estado funcional y goza de una buena calificación en la Google Playstore.
 
-Para esta aplicación será importante realizar pruebas random dada la facilidad para realizarlas en Android.
+Para esta aplicación será importante realizar pruebas random dada la facilidad para realizarlas en Android. Desafortunadamente no se tuvo mucho tiempo para implementar pruebas aleatorias, y por errores de dependencias no se tuvo mucho tiempo para implementar BDT. Se hizo el diseño de estas pruebas a partir de las pruebas exploratorias, pero no se logró implementar todas estas pruebas.
