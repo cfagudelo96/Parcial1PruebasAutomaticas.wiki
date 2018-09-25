@@ -20,6 +20,8 @@ Las especies de gremlins y mogwais que serán usadas teniendo en cuenta que los 
 
 También se cambia la estrategia de la horda para darle una prioridad mayor al formFiller gremlin (45%), luego al clicker gremlin (45%) y por último al scroller (10%).
 
+Se implementaron para esta aplicación pruebas BDT implementadas con Cucumber usando Webdriver.io. Se trató de implementar pruebas para los features de Login, Sign up y buscar profesores. Se realizaron también para estos múltiples escenarios en la mayoría de features.
+
 ## Estrategia para AntennaPod
 AntennaPod es una aplicación móvil Open Source para dispositivos Android que permite suscribirse y descargar podcasts. La aplicación se encuentra actualmente en un estado funcional y goza de una buena calificación en la Google Playstore.
 
